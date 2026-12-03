@@ -6,12 +6,20 @@ Los avances están completamente documentos en los siguientes enlaces.
 - [Ver commits del Hito 1](docs/historial_commits.md#hito-nro-1-05-noviembre)
 - [Ver commits del Hito 2](docs/historial_commits.md#hito-nro-2-10-noviembre)
 - [Ver commits del Hito 3](docs/historial_commits.md#hito-nro-3-17-noviembre)
+- [Ver commits del Hito 4](docs/historial_commits.md#hito-nro-4-03-diciembre)
+
 
 ## ➔ Bitácora Semanal
 De igual forma se segmentará la bitácora de errores mediante los hitos.
 - [Leer lecciones aprendidas (Hito 1)](docs/bitácora_semanal.md#hito-nro-1)
 - [Leer lecciones aprendidas (Hito 2)](docs/bitácora_semanal.md#hito-nro-2)
 - [Leer lecciones aprendidas (Hito 3)](docs/bitácora_semanal.md#hito-nro-3)
+
+## ➔ Recursos Adjuntos
+Se presentará enlaces para poder acceder a la API utilizada para el proyecto. Así mismo la base de datos base, la integración de datos base y la base de datos utilizada en el proyecto.
+
+- [Drive con Recursos del API] (https://drive.google.com/drive/folders/1er5SXJzS0vzTVPx0MbiSjoAr1jZTtzQb?usp=sharing)
+- [Drive con Recursos del SQL] (https://drive.google.com/drive/folders/1Qr4lYtbFzd5gPBJeCzHHEbBn5-NIRbGl?usp=sharing)
 
 ## ➔ Plan de Avance
 El plan de avance nos permitirá conocer la distribución por porcentajes sobre el avance según de los requerimientos funcionales.
@@ -29,21 +37,21 @@ El plan de avance nos permitirá conocer la distribución por porcentajes sobre 
 | 9 | Reproducir pronunciación | 18% | Completo |
 | 10 | Ver historial semanal | 7% | Completo |
 | 11 | Ver progreso diario | 4% | Completo |
-| 12 | Responder ejercicio de escucha | 9% | Pendiente |
-| 13 | Retroalimentar ejercicio de escucha | 18% | Pendiente |
-| | **Total** | **73%** | **En Progreso** |
+| 12 | Responder ejercicio de escucha | 9% | Completo |
+| 13 | Retroalimentar ejercicio de escucha | 18% | Completo |
+| | **Total** | **100%** | **Completo** |
 
 ## ➔ Tablero de Tareas
 El progreso se presentará mediante una tabla para verificar los avances correspondientes.
 
 | Estado | Cantidad |
 | :--- | :---: |
-| ✅ Completado | 11 |
+| ✅ Completado | 13 |
 | 🔄 En progreso | 0 |
-| ⏳ Pendiente | 2 |
+| ⏳ Pendiente | 0 |
 | **Total** | **13** |
 
-![alt text]({BCC03E70-FF38-4351-B8CD-021DF00C7BDA}.png)
+![alt text]({D7A28D94-AF2F-46A9-BE8D-D399F58371F7}.png)
 
 [Project de VocabularyApp](https://github.com/users/DannielsRMN/projects/1)
 
@@ -64,7 +72,7 @@ El progreso se presentará mediante una tabla para verificar los avances corresp
 ![alt text](image-4.png)
 
 ### 6. Ejercicios de Escucha
-![alt text](image-5.png)
+![alt text](image-8.png)
 
 ### 7. Vocabulario (Escucha de Pronunciación)
 ![alt text](image-6.png)
@@ -73,4 +81,4 @@ El progreso se presentará mediante una tabla para verificar los avances corresp
 ![alt text](image-7.png)
 
 ## ➔ Video de Presentación
-[![Video demostrativo del Hito 3](https://img.youtube.com/vi/JaeZFHh8OvA/maxresdefault.jpg)](https://www.youtube.com/watch?v=JaeZFHh8OvA)   
+[![Video demostrativo del Hito 3](https://img.youtube.com/vi/0R_J2LyUthQ/maxresdefault.jpg)](https://youtu.be/0R_J2LyUthQ)   

@@ -265,3 +265,21 @@ Se presentarán los commits según los entregables o hitos a resolver, actual
 > Fecha y Hora: 19/11/2026 17:37
 
 ![alt text]({1F8DB2DC-EB3F-4576-87D3-90A4AF2DA82B}.png)
+
+## Hito Nro. 4 (03 Diciembre)
+### FEAT: Registro de eventos de los usuarios (Historial)
+> Fecha y Hora: 25/11/2026 05:21
+
+![alt text]({2F0818EF-2532-46C3-ACFB-B41F06AFFBBC}.png)
+
+### FEAT: Integración de la lógica para los ejercicios de escucha (Listening)
+> Fecha y Hora: 25/11/2026 09:42
+
+![alt text]({22EE5F2E-3B4A-46CE-998C-A0076489F2ED}.png)
+
+### Integración final de documentos
+> Fecha y Hora: 03/12/2026 17:40+
+
+Se presentó todo los recursos adicionales como la actualización del historial de commits y en especial correción del ReadME para poder presentar los enlaces a la API completa para ser usada y como adicional los archivos SQL para hacer uso de los datos simulados actuales y los datos base.
+
+![alt text]({F8C9D53C-5847-4F3C-A818-029F63209579}.png)

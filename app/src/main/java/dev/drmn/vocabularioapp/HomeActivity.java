@@ -87,7 +87,7 @@ public class HomeActivity extends AppCompatActivity {
                             }
                             rachaStr = String.valueOf(racha);
                             tvRacha.setText(rachaStr);
-                            Log.i("Valor Racha", rachaStr);   // aquí sí vale 5
+                            Log.i("Valor Racha", rachaStr);
                         } catch (Exception e) {
                             Log.e("Racha", "Error", e);
                         }
